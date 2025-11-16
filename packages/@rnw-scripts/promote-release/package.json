@@ -16,7 +16,7 @@
     "@rnw-scripts/find-repo-root": "0.0.4",
     "chalk": "^4.1.0",
     "glob": "^7.1.6",
-    "js-yaml": "^3.14.0",
+    "js-yaml": "^4.1.1",
     "lodash": "^4.17.15",
     "simple-git": "^1.131.0",
     "yargs": "^15.3.1"
